@@ -1,6 +1,6 @@
 **Purpose**: Load multiple excel files into single data frame
 
-### Dataset
+# Dataset
 Spark Excel supports loading multiple excel files with glob pattern as well as Key=Value structured folder. For example, in test's resource folder, we have and example ca_dataset:
 ```bash
 src/test/resources/spreadsheets/ca_dataset/
@@ -23,7 +23,7 @@ src/test/resources/spreadsheets/ca_dataset/
 5 directories, 10 files
 ```
 
-### With Glob Pattern
+# With Glob Pattern
 This dataset can be loaded with glob pattern
 ```python
 df = spark.read.format("excel") \
@@ -40,7 +40,7 @@ df = spark.read.format("excel") \
    .load("src/test/resources/spreadsheets/ca_dataset/2019/Quarter=4/*.xlsx")
 ```
 
-### Key=Value Folder Structure
+# Key=Value Folder Structure
 Or, relies on known structure of Key=Value
 ```python
 df = spark.read.format("excel") \
