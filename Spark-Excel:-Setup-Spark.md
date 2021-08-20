@@ -9,12 +9,12 @@ Spark Excel, as of August 2021, beside the bundled jars, need following dependen
 * [xmlbeans](https://mvnrepository.com/artifact/org.apache.xmlbeans/xmlbeans/3.1.0)
 * [commons-collections4](https://mvnrepository.com/artifact/org.apache.commons/commons-collections4/4.4)
 
-# Method A: Put into $SPARK_HOME/jars
+# A: Put into $SPARK_HOME/jars
 Put a copy of spark-excel and its dependencies jar files into $SPARK_HOME/jars folder. If this is a cluster setup, make sure spark driver and all executor nodes have their $SPARK_HOME/jars get updated as well.
 
 Restart spark/spark-cluster to make these jars file available.
 
-# Method B: Cannot put spark-excel into $SPARK_HOME/jars
+# B: Cannot put spark-excel into $SPARK_HOME/jars
 
 For pyspark's bundled spark distribution or with existing SPARK_HOME that cannot add additional jar files. In this case, please make sure sparks-excel and its dependencies jar files are ready. Then pass these jars file to spark session builder as following:
 
