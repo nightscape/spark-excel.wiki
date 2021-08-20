@@ -8,7 +8,7 @@ df = spark.read.format("excel") \
    .option("header", True) \
    .option("inferSchema", True) \
    .load("<Please change to your path>/src/test/resources/spreadsheets/ca_dataset/2019/*/*.xlsx") \
-   .withColumn("file_name", input_file_name)
+   .withColumn("file_name", input_file_name())
 df.show(10)
 ```
 Result
@@ -34,8 +34,21 @@ only showing top 10 rows
 ```python
 from pyspark.sql.functions import regexp_extract
 
-df.select(regexp_extract('file_name', '.*/(.*)\.xlsx$', 1)) \
-   .show()
+df.withColumn("file_name", regexp_extract('file_name', '.*/(.*)\.xlsx$', 1)) \
+   .show(5)
+```
+Got
+```bash
++---+-----+-----------+----------------+----------------+--------------+--------------+--------------+--------------+---------+
+|Day|Month|Customer ID|   Customer Name|Standard Package|Extra Option 1|Extra Option 2|Extra Option 3|         Staff|file_name|
++---+-----+-----------+----------------+----------------+--------------+--------------+--------------+--------------+---------+
+|  1|   11|      CA767|  Vũ Phương Thảo|           14000|          null|          null|          null|   Teresa Teng|    ca_11|
+|  2|   11|      CA768|     Lê Thị Trâm|            null|          null|          2000|          null|Marilyn Monroe|    ca_11|
+|  2|   11|      CA769|        Lê Trung|            null|          null|          1200|          null|   Teresa Teng|    ca_11|
+|  3|   11|      CA770|Nguyễn Thảo Hiền|            null|          null|          1700|          null|   Teresa Teng|    ca_11|
+|  3|   11|      CA771|  Nguyễn Thu Huệ|            null|          null|          1800|          null|   Teresa Teng|    ca_11|
++---+-----+-----------+----------------+----------------+--------------+--------------+--------------+--------------+---------+
+only showing top 5 rows
 ```
 
 # References
