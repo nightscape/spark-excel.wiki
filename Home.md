@@ -1,6 +1,6 @@
 Welcome to the spark-excel wiki!
 
-There are two main categories of this wiki.
+There are two main categories:
 * Pages with "Spark Excel" prefix are for definition and references
 * Pages with "Examples" prefix are example, each one will try to highlight one (or some) main use case with given options in action
 
