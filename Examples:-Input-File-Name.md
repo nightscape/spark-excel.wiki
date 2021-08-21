@@ -1,4 +1,4 @@
-**Purpose**: Have extra column with original file path (or part of it) for each row
+**Purpose**: Have extra column with values of original file paths
 
 # Extra column with original file path
 ```python
