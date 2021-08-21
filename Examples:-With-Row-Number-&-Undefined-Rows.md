@@ -5,6 +5,8 @@ Let use data file issue_285_bryce21.xlsx for this example
 
 ```python
 from pyspark.sql.types import StructType, StructField, IntegerType, StringType
+
+ROOT="/<please-change>/to/your-path"
 schema = StructType([
     StructField("RowID", IntegerType(), True),
     StructField("1", StringType(), True),
