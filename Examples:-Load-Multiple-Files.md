@@ -1,4 +1,4 @@
-**Purpose**: Load multiple excel files into single data frame
+**Purpose**: Load multiple Excel files into single data frame
 
 # Dataset
 Spark Excel supports loading multiple excel files with glob pattern as well as Key=Value structured folder. For example, in test's resource folder, there is an example ca_dataset:
