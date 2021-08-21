@@ -4,10 +4,12 @@
 ```python
 from pyspark.sql.functions import input_file_name
 
+ROOT="/<please-change>/to/your-path"
+
 df = spark.read.format("excel") \
    .option("header", True) \
    .option("inferSchema", True) \
-   .load("<Please change to your path>/src/test/resources/spreadsheets/ca_dataset/2019/*/*.xlsx") \
+   .load(f"{ROOT}/src/test/resources/spreadsheets/ca_dataset/2019/*/*.xlsx") \
    .withColumn("file_name", input_file_name())
 df.show(10)
 ```
