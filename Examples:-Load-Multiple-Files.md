@@ -22,7 +22,7 @@ src/test/resources/spreadsheets/ca_dataset/
 
 5 directories, 10 files
 ```
-_Note: Names and IDs in this dataset are not real._
+_Note: Names and IDs in this ca_dataset are not real._
 
 # With Glob Pattern
 This dataset can be loaded with glob pattern
