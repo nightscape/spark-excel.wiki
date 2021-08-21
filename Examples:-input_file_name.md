@@ -52,6 +52,6 @@ only showing top 5 rows
 ```
 
 # References
-* [input_file_name](http://spark.apache.org/docs/latest/api/python/reference/api/pyspark.sql.functions.input_file_name.html)
-* [regexp_extract](https://spark.apache.org/docs/latest/api/python/reference/api/pyspark.sql.functions.regexp_extract.html)
+* [Pyspark: input_file_name](http://spark.apache.org/docs/latest/api/python/reference/api/pyspark.sql.functions.input_file_name.html)
+* [Pyspark: regexp_extract](https://spark.apache.org/docs/latest/api/python/reference/api/pyspark.sql.functions.regexp_extract.html)
 * [#52 input_file_name returns empty string](https://github.com/crealytics/spark-excel/issues/52)
