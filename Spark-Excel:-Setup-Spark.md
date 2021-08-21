@@ -20,7 +20,6 @@ For pyspark's bundled spark distribution or with existing SPARK_HOME that cannot
 
 ```python
 from pyspark.sql import SparkSession
-from pyspark.sql.functions import input_file_name
 
 SPARK_EXCEL_LIBS="/path/to/spark-excel/jars" # Update this please
 
