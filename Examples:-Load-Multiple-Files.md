@@ -1,7 +1,7 @@
 **Purpose**: Load multiple excel files into single data frame
 
 # Dataset
-Spark Excel supports loading multiple excel files with glob pattern as well as Key=Value structured folder. For example, in test's resource folder, we have and example ca_dataset:
+Spark Excel supports loading multiple excel files with glob pattern as well as Key=Value structured folder. For example, in test's resource folder, there is an example ca_dataset:
 ```bash
 src/test/resources/spreadsheets/ca_dataset/
 └── 2019
@@ -22,14 +22,17 @@ src/test/resources/spreadsheets/ca_dataset/
 
 5 directories, 10 files
 ```
+_Note: Names and IDs in this dataset are not real._
 
 # With Glob Pattern
 This dataset can be loaded with glob pattern
 ```python
+ROOT="/<please-change>/to/your-path"
+
 df = spark.read.format("excel") \
    .option("header", True) \
    .option("inferSchema", True) \
-   .load("src/test/resources/spreadsheets/ca_dataset/2019/*/*.xlsx")
+   .load(f"{ROOT}/src/test/resources/spreadsheets/ca_dataset/2019/*/*.xlsx")
 ```
 
 With glob pattern, we can load subset of data by using a matching pattern
@@ -37,7 +40,7 @@ With glob pattern, we can load subset of data by using a matching pattern
 df = spark.read.format("excel") \
    .option("header", True) \
    .option("inferSchema", True) \
-   .load("src/test/resources/spreadsheets/ca_dataset/2019/Quarter=4/*.xlsx")
+   .load(f"{ROOT}/src/test/resources/spreadsheets/ca_dataset/2019/Quarter=4/*.xlsx")
 ```
 
 # Key=Value Folder Structure
@@ -46,5 +49,33 @@ Or, relies on known structure of Key=Value
 df = spark.read.format("excel") \
    .option("header", True) \
    .option("inferSchema", True) \
-   .load("src/test/resources/spreadsheets/ca_dataset/2019")
+   .load(f"{ROOT}/src/test/resources/spreadsheets/ca_dataset/2019")
+
+df.printSchema()
+df.groupBy("Quarter").count().show()
 ```
+
+Got
+```bash
+root
+ |-- Day: integer (nullable = true)
+ |-- Month: integer (nullable = true)
+ |-- Customer ID: string (nullable = true)
+ |-- Customer Name: string (nullable = true)
+ |-- Standard Package: integer (nullable = true)
+ |-- Extra Option 1: integer (nullable = true)
+ |-- Extra Option 2: integer (nullable = true)
+ |-- Extra Option 3: integer (nullable = true)
+ |-- Staff: string (nullable = true)
+ |-- Quarter: integer (nullable = true)
+
++-------+-----+
+|Quarter|count|
++-------+-----+
+|      1|    7|
+|      3|  186|
+|      4|  224|
+|      2|  161|
++-------+-----+
+```
+With `Quarter` column and its values are populated from directory structure.
