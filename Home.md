@@ -73,6 +73,8 @@ Restart Jupyter python kernel and rerun SparkSession.builder paragraph to make s
 |workbookPassword|(empty)|Support|Support|Workbook password, optional|
 |zoneId|(empty)|Support|||
 
+Or you can checkout the actual [ExcelOptions.scala](https://github.com/crealytics/spark-excel/blob/main/src/main/scala/com/crealytics/spark/v2/excel/ExcelOptions.scala)
+
 # References:
 * [Spark Session Configurations](https://spark.apache.org/docs/latest/configuration.html)
 * [poi-ooxm](https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml/4.1.2) (already bundled with spark-excel.jars)
