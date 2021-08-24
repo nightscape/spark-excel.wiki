@@ -16,7 +16,7 @@ Spark Excel, as of August 2021, beside the bundled jars, need following dependen
 * [commons-collections4](https://mvnrepository.com/artifact/org.apache.commons/commons-collections4/4.4)
 
 ## Method I: Put into $SPARK_HOME/jars
-Put a copy of spark-excel and its dependencies jar files into $SPARK_HOME/jars folder. If this is a cluster setup, make sure spark driver and all executor nodes have their $SPARK_HOME/jars get updated as well.
+Put a copy of spark-excel and its dependencies jar files into the $SPARK_HOME/jars folder. If this is a cluster setup, make sure spark driver and all executor nodes have their $SPARK_HOME/jars get updated as well.
 
 Restart spark/spark-cluster to make these jars available.
 
@@ -64,7 +64,7 @@ Restart Jupyter python kernel and rerun SparkSession.builder paragraph to make s
 |nanValue|NaN|Support||nanValue|
 |negativeInf|Inf|Support||negativeInf|
 |nullValue|(empty)|Support||nullValue|
-|parseMode|permissive|Support||Parsing mode, how to handle corrupted record. Default to permissive|
+|parseMode|permissive|Support||Parsing mode, how to handle corrupted records. Default to permissive|
 |positiveInf|Inf|Support||positiveInf|
 |samplingRatio|1.0 (all)|Support||Defines fraction of file used for schema inferring. For default and invalid values, 1.0 will be used|
 |timestampFormat||Support||Format to parse timestamp from text cell|
