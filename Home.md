@@ -9,7 +9,7 @@ This wiki will be built gradually. And it means to be open for edit, feel free t
 ## Dependencies
 
 Spark Excel, as of August 2021, beside the bundled jars, need following dependencies
-* spark-excel_2.12-0.13.7+63-744368f8-SNAPSHOT.jar (self build with `sbt assembly`, for example)
+* [spark-excel_2.12](https://mvnrepository.com/artifact/com.crealytics/spark-excel_2.12/0.14.0) (or build with `sbt assembly`)
 * [poi-ooxm](https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml/4.1.2) (already bundled with spark-excel.jars)
 * [poi-ooxml-schemas](https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml-schemas/4.1.2)
 * [xmlbeans](https://mvnrepository.com/artifact/org.apache.xmlbeans/xmlbeans/3.1.0)
@@ -30,7 +30,7 @@ from pyspark.sql import SparkSession
 SPARK_EXCEL_LIBS="/path/to/spark-excel/jars" # Update this please
 
 DEPENDENCIES_JARS = [
-    f"{SPARK_EXCEL_LIBS}/spark-excel_2.12-0.13.7+63-744368f8-SNAPSHOT.jar",
+    f"{SPARK_EXCEL_LIBS}/spark-excel_2.12-0.14.0.jar",
     f"{SPARK_EXCEL_LIBS}/poi-ooxml-schemas-4.1.2.jar",
     f"{SPARK_EXCEL_LIBS}/commons-collections4-4.4.jar",
     f"{SPARK_EXCEL_LIBS}/xmlbeans-3.1.0.jar"
