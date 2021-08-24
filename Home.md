@@ -15,6 +15,8 @@ Spark Excel, as of August 2021, beside the bundled jars, need following dependen
 * [xmlbeans](https://mvnrepository.com/artifact/org.apache.xmlbeans/xmlbeans/3.1.0)
 * [commons-collections4](https://mvnrepository.com/artifact/org.apache.commons/commons-collections4/4.4)
 
+Credit to [#133 Apache commons dependency issue & @jakeatmsft and @fwani solution](https://github.com/crealytics/spark-excel/issues/133)
+
 ## Method I: Put into $SPARK_HOME/jars
 Put a copy of spark-excel and its dependencies jar files into the $SPARK_HOME/jars folder. If this is a cluster setup, make sure spark driver and all executor nodes have their $SPARK_HOME/jars get updated as well.
 
