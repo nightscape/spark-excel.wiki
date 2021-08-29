@@ -84,6 +84,7 @@ With `Quarter` column and its values are populated from directory structure.
 * [#74 Allow reading multiple files specified as a list OR by a pattern](https://github.com/crealytics/spark-excel/issues/74)
 * [#97 Reading multiple files](https://github.com/crealytics/spark-excel/issues/97)
 * [#185 Unable to Partition while saving as Excel file](https://github.com/crealytics/spark-excel/issues/185)
+* [#230 Can you support reading directories?](https://github.com/crealytics/spark-excel/issues/230)
 * [#371 Cannot read/load folder in spark](https://github.com/crealytics/spark-excel/issues/371)
 * [#365 Add option for pathGlobFilter and partitioning](https://github.com/crealytics/spark-excel/issues/365)
 * [#396 Not able to read multiple xlsx files together](https://github.com/crealytics/spark-excel/issues/396)
