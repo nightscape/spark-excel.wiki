@@ -5,6 +5,10 @@ There are pages with "Examples" prefix are examples, each one will try to highli
 
 This wiki will be built gradually. And it means to be open for edit, feel free to jump in and correct existing bugs and issues.
 
+**TBD**:
+* Spark-excel with Azure, for example: https://github.com/crealytics/spark-excel/issues/282
+* Spark-excel with Databricks, for example: https://github.com/crealytics/spark-excel/issues/125
+
 # Setup Spark Excel
 ## Dependencies
 
