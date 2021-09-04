@@ -85,3 +85,4 @@ There are rows for undefined Excel rows now. For undefined Excel row, its row-nu
 * [#59 Rows are returned in incorrect order on cluster](https://github.com/crealytics/spark-excel/issues/59)
 * [#115 Can we get the excel row number column while reading Excel file to the dataframe?](https://github.com/crealytics/spark-excel/issues/115)
 * [#285 Empty rows are automatically removed. Is it possible to not have that behavior?](https://github.com/crealytics/spark-excel/issues/285)
+* [#352 When some data lines in the middle are empty, you cannot see these empty data when outputting data](https://github.com/crealytics/spark-excel/issues/352)
