@@ -2,7 +2,7 @@
 
 Credit: to @[datadu-de](https://github.com/datadu-de) for sharing this example
 
-# Excel file
+# Missing column names excel file
 You can follow the linked issue #366 or access the sample file from: [df_empty_headers_not_working.xlsx](https://github.com/crealytics/spark-excel/files/6320379/df_empty_headers_not_working.xlsx)
 
 For this excel file, there are some columns without header and needed data is not from the first row, as we can see in this screenshot:
