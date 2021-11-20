@@ -75,7 +75,7 @@ Restart Jupyter python kernel and rerun SparkSession.builder paragraph to make s
 |samplingRatio|1.0 (all)|Support||Defines fraction of file used for schema inferring. For default and invalid values, 1.0 will be used|
 |timestampFormat||Support||Format to parse timestamp from text cell|
 |useNullForErrorCells|Yes|Support||Use null value for error cells|
-|usePlainNumberFormat|False|Support||If true, format the cells without rounding and scientific notations|
+|usePlainNumberFormat|False||Support|If true, format the cells without rounding and scientific notations|
 |workbookPassword|(empty)|Support|Support|Workbook password, optional|
 |zoneId|(empty)|Support|||
 
